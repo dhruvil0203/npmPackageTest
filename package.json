@@ -1,0 +1,17 @@
+{
+  "name": "alert-button-widget",
+  "version": "1.0.2",
+  "description": "A simple button with beautiful alert popup",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo 'Open test.html in browser to test'"
+  },
+  "keywords": [
+    "button",
+    "alert",
+    "popup",
+    "ui"
+  ],
+  "author": "Dhruvil Mistry",
+  "license": "MIT"
+}
